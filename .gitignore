@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+server/.venv/
+server/habit.db
+server/**/__pycache__/
+**/__pycache__/
+.idea/
+.vscode/
+unpackage/
+apps/mini/dist/
+*.pyc
+.pytest_cache/

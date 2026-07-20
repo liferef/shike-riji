@@ -1,0 +1,82 @@
+{
+  "pages": [
+    {
+      "path": "pages/today/index",
+      "style": {
+        "navigationBarTitleText": "今日",
+        "navigationBarBackgroundColor": "#EEF2EF",
+        "backgroundColor": "#EEF2EF"
+      }
+    },
+    {
+      "path": "pages/circle/index",
+      "style": {
+        "navigationBarTitleText": "圈子",
+        "navigationBarBackgroundColor": "#EEF2EF",
+        "backgroundColor": "#EEF2EF"
+      }
+    },
+    {
+      "path": "pages/report/index",
+      "style": {
+        "navigationBarTitleText": "周报",
+        "navigationBarBackgroundColor": "#EEF2EF",
+        "backgroundColor": "#EEF2EF"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationBarBackgroundColor": "#EEF2EF",
+        "backgroundColor": "#EEF2EF"
+      }
+    },
+    {
+      "path": "pages/h5-login/index",
+      "style": {
+        "navigationBarTitleText": "H5 登录",
+        "navigationBarBackgroundColor": "#EEF2EF",
+        "backgroundColor": "#EEF2EF"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#6B7468",
+    "selectedColor": "#1F4D45",
+    "backgroundColor": "#F7FAF8",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/today/index",
+        "text": "今日",
+        "iconPath": "static/tab/today.png",
+        "selectedIconPath": "static/tab/today-active.png"
+      },
+      {
+        "pagePath": "pages/circle/index",
+        "text": "圈子",
+        "iconPath": "static/tab/circle.png",
+        "selectedIconPath": "static/tab/circle-active.png"
+      },
+      {
+        "pagePath": "pages/report/index",
+        "text": "周报",
+        "iconPath": "static/tab/report.png",
+        "selectedIconPath": "static/tab/report-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tab/mine.png",
+        "selectedIconPath": "static/tab/mine-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "生活打卡",
+    "navigationBarBackgroundColor": "#EEF2EF",
+    "backgroundColor": "#EEF2EF"
+  }
+}
